@@ -1,7 +1,5 @@
 # Гайд: настройка zapret для YouTube и Discord
 
-> Инструкция перенесена из исходного документа Word. Скриншоты сохранены ниже по тексту.
-
 ## 1. Скачивание оригинального zapret
 
 Переходишь по этой ссылке: https://github.com/Flowseal/zapret-discord-youtube/releases
